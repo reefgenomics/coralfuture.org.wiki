@@ -1,1 +1,1 @@
-Welcome to the coral-future wiki!
+Welcome to the Coral Future Wiki!
