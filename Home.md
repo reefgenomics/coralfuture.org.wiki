@@ -1,7 +1,7 @@
 # Welcome
 
-Welcome to the coral-future wiki!
+Welcome to the Coral Future Wiki!
 
-# Developer Documentation
+# Developer Guide
 
-* 
+* [Public API](https://github.com/greenjune-ship-it/coral-future/wiki/Public-API)
