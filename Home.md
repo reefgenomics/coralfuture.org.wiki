@@ -4,7 +4,7 @@ Welcome to the Coral Future Wiki!
 
 # User Guide
 
-Placeholder
+* [Glossary](https://github.com/greenjune-ship-it/coral-future/wiki/Glossary)
 
 # Developer Guide
 
