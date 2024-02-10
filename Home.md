@@ -10,4 +10,5 @@ If you want to contribute to our database and submit your dataset, check out our
 
 # Developer Guide
 
+* [Data Model](https://github.com/greenjune-ship-it/coral-future/wiki/Data-Model)
 * [Public API](https://github.com/greenjune-ship-it/coral-future/wiki/Public-API)
