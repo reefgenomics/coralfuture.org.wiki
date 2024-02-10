@@ -1,5 +1,7 @@
 # Data Model
 
+Check out the [schema](https://github.com/greenjune-ship-it/coral-future/blob/main/django_app/models.pdf) based on the data model.
+
 ## Graph models
 
 Generate graph model with `django-extensions`
